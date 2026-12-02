@@ -12,6 +12,11 @@ Everything here is hand-curated Markdown. No site source code, datasets, credent
 - Studio Umbra: Europa group: https://www.roblox.com/communities/35845070/Studio-Umbra-Europa (Discord is linked from its Social Links; no direct invite is published on the board)
 - Fandom wiki: https://stand-out-roblox.fandom.com/wiki/Stands
 
+## What is in this repository
+
+- [`stands.md`](stands.md) — all 50 Stands with board rarity, tags, first listed cooldown and EX-costed abilities
+- [`changelog.md`](changelog.md) — additions and rarity changes between the retired snapshot and the active board
+
 ## standouttiers.com pages
 
 - [/](https://standouttiers.com/) — tier list with S/A/B/C editorial grades
@@ -21,9 +26,10 @@ Everything here is hand-curated Markdown. No site source code, datasets, credent
 - [/rarity/](https://standouttiers.com/rarity/) — Stands grouped by the five official rarities
 - [/arrows/](https://standouttiers.com/arrows/) — official arrow rates and expected-draw calculator
 - [/guides/](https://standouttiers.com/guides/) — first-Stand, removal, storage and other mechanics guides
+- [/gamepasses/](https://standouttiers.com/gamepasses/) — Robux prices taken from the in-game shop
 
 ## Data policy
 
-Rarity, arrow rates, codes and cooldowns are transcribed from the official Trello boards. S/A/B/C grades are labelled editorial opinion. Board data checked 2026-11-20.
+Rarity, arrow rates, codes and cooldowns are transcribed from the official Trello boards. S/A/B/C grades on the site are labelled editorial opinion and are not reproduced here. Board data checked 2026-12-01.
 
 All in-game imagery belongs to its owners and is used only for identification on standouttiers.com; no images are redistributed here.
